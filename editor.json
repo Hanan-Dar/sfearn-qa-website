@@ -60,6 +60,10 @@
           "file": "sites/main/src/content/pages/index.yaml"
         },
         {
+          "url": "/blog/{slug}",
+          "file": "sites/main/src/content/blog/{slug}.md"
+        },
+        {
           "url": "/{path}",
           "file": "sites/main/src/content/pages/{path}.yaml"
         }

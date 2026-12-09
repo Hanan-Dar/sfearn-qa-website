@@ -1,29 +1,46 @@
 {
   "items": [
-    { "label": "Services", "href": "/services" },
-    { "label": "Areas covered", "href": "/areas" },
-    { "label": "Reviews", "href": "/reviews" },
-    { "label": "About", "href": "/about" },
-    { "label": "Contact", "href": "/contact" }
-  ],
-  "cta": { "label": "Get a quote", "href": "/contact" },
-  "footer": [
     {
-      "title": "Services",
-      "links": [
-        { "label": "Boiler repairs and servicing", "href": "/services/boiler-repairs" },
-        { "label": "Bathroom installation", "href": "/services/bathroom-installation" },
-        { "label": "Emergency plumbing", "href": "/services/emergency-plumbing" },
-        { "label": "All services", "href": "/services" }
-      ]
+      "label": "Plumber",
+      "href": "/plumber-in-leeds"
     },
     {
-      "title": "Company",
+      "label": "Underfloor Heating",
+      "href": "/underfloor-heating"
+    },
+    {
+      "label": "Bathroom",
+      "href": "/bathroom-fitting"
+    },
+    {
+      "label": "Contact",
+      "href": "/contact"
+    }
+  ],
+  "cta": {
+    "label": "Get a quote",
+    "href": "/contact"
+  },
+  "footer": [
+    {
+      "title": "Pages",
       "links": [
-        { "label": "About us", "href": "/about" },
-        { "label": "Reviews", "href": "/reviews" },
-        { "label": "Areas covered", "href": "/areas" },
-        { "label": "Contact", "href": "/contact" }
+        {
+          "label": "Plumber",
+          "href": "/plumber-in-leeds"
+        },
+        {
+          "label": "Underfloor Heating",
+          "href": "/underfloor-heating"
+        },
+        {
+          "label": "Bathroom",
+          "href": "/bathroom-fitting"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact"
+        }
       ]
     }
   ]

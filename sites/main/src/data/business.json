@@ -1,0 +1,20 @@
+{
+  "name": "Sfearn Import QA",
+  "description": "Plumbing and heating in Leeds: boiler installs, repairs and servicing, heat pumps, underfloor heating and bathrooms.",
+  "businessType": "HomeAndConstructionBusiness",
+  "contact": {
+    "email": "hanan@pragtex.com"
+  },
+  "address": {
+    "locality": "Leeds",
+    "country": "GB"
+  },
+  "areasServed": [
+    "Leeds",
+    "Wetherby",
+    "Harrogate"
+  ],
+  "openingHours": [],
+  "logo": "/media/logo.svg",
+  "social": []
+}

@@ -1,0 +1,403 @@
+{
+  "website": "https://sfearnplumbing.co.uk",
+  "readAt": "2026-12-09T12:09:01.735Z",
+  "colours": {
+    "primary": "#3399cc",
+    "accent": "#483182"
+  },
+  "fonts": {
+    "heading": "Lobster",
+    "body": "Poppins"
+  },
+  "logo": "https://sfearnplumbing.co.uk/wp-content/uploads/2018/12/SFearn_Logo_Medium_Landscape_ltd_v1.png",
+  "photo": "https://sfearnplumbing.co.uk/wp-content/uploads/2023/12/shutterstock_2371804105-1024x687.jpg",
+  "pages": [
+    {
+      "path": "/",
+      "newPath": "/",
+      "desktop": ".craeft/old-site/home-desktop.jpg",
+      "phone": ".craeft/old-site/home-phone.jpg"
+    },
+    {
+      "path": "/plumber-in-leeds",
+      "newPath": "/plumber-in-leeds",
+      "desktop": ".craeft/old-site/plumber-in-leeds-desktop.jpg",
+      "phone": ".craeft/old-site/plumber-in-leeds-phone.jpg"
+    },
+    {
+      "path": "/underfloor-heating",
+      "newPath": "/underfloor-heating",
+      "desktop": ".craeft/old-site/underfloor-heating-desktop.jpg",
+      "phone": ".craeft/old-site/underfloor-heating-phone.jpg"
+    },
+    {
+      "path": "/bathroom-fitting",
+      "newPath": "/bathroom-fitting",
+      "desktop": ".craeft/old-site/bathroom-fitting-desktop.jpg",
+      "phone": ".craeft/old-site/bathroom-fitting-phone.jpg"
+    }
+  ],
+  "notes": [],
+  "notImported": [
+    {
+      "url": "https://sfearnplumbing.co.uk/privacy-policy",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/cookie-policy-uk",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/complaints-procedure",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/how-to-choose-a-reliable-plumbing-and-heating-expert-for-a-new-boiler",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/how-do-i-diagnose-common-boiler-faults-at-home",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/renting-out-a-new-property-do-you-have-a-gas-safe-certificate-in-leeds",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/best-boiler-types-for-a-three-bedroom-house-in-leeds",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/hello-world",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/martin-lewis-on-air-source-heat-pumps-the-energy-suppliers-now-offering-heat-pump-tariffs",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/boiler-service-in-leeds-keeping-your-home-safe-and-warm-with-s-fearn-plumbing-heating",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/leeds-homeowners-get-your-boiler-service-now-for-a-worry-free-winter",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/why-upgrading-your-boiler-in-leeds-is-a-smart-investment-for-your-home",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/are-there-boiler-installation-services-in-leeds-specialising-in-energy-efficient-models-in-2026-talk-to-us",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/essential-guide-to-boiler-service-in-leeds-ensure-your-home-stays-warm-and-efficient",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/top-energy-saving-tips-for-christmas-2024-in-leeds",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/boston-spa-beer-festival-s-fearn-plumbing-are-sponsoring-a-beer",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/essential-boiler-questions-answered-for-leeds-residents-your-winter-survival-guide",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/how-to-save-on-your-gas-and-electric-bills-in-2025",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/top-reasons-why-homeowners-should-consider-an-air-source-heat-pump",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/understanding-boiler-quotes-in-leeds-a-homeowners-checklist",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/up-skilling-our-worcester-bosch-gas-engineers",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/5-features-to-consider-for-your-luxury-bathroom-renovation",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/why-choose-us-for-a-boiler-installation-near-you-in-leeds-in-2026",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/smelling-gas-in-your-leeds-home-heres-what-to-do",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/is-an-air-source-heat-pump-suitable-for-your-home",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/can-air-source-heat-pumps-run-radiators",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/using-a-plunger",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/the-freezing-start-to-2026-get-a-same-day-boiler-service-in-leeds",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/what-are-the-average-costs-for-installing-a-new-boiler-in-leeds",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/connecting-underfloor-heating-with-heat-pumps-pros-and-cons",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/why-regular-boiler-service-and-a-carbon-monoxide-detector-are-essential-for-home-safety",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/air-source-heat-pump-benefits",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/smart-thermostatic-radiator-valves-are-a-great-way-to-easily-zone-central-heating-into-rooms-or-groups-of-rooms",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/reduce-your-heating-bills-now-with-these-quick-tips",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/air-source-heat-pump-cooling-can-heat-pumps-cool-your-home",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/which-insurance-providers-provide-home-emergency-cover-or-breakdown-cover-for-heat-pumps",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/terms-conditions",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/gas-engineer-leeds-why-s-fearn-plumbing-and-heating",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/plumber-wetherby",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/category/local-stuff",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/category/bathroom-renovation",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/category/our-projects",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/category/gas-engineer",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/category/underfloor-heating",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/category/uncategorized",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/category/helpful-tips",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/category/air-source-heat-pump",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/category/s-fearn-plumbing",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/category/boiler-installation",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/category/boiler-service",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/category/energy-saving",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/category/radiator",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/category/heating",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/ashp-faq",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/blog/page/2",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2026/11",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2026/10",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2026/09",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2026/08",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2026/06",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2026/05",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2026/04",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2026/03",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2026/02",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2026/01",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2025/12",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2025/11",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2025/10",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2025/09",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2025/08",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2025/07",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2025/06",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2025/05",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2025/04",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2025/03",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2025/02",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2024/12",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2024/11",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2024/10",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2024/09",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2024/08",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2024/07",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2024/04",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2024/03",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2023/12",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2023/11",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2023/10",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2023/09",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2020/07",
+      "why": "over the 30-page limit"
+    },
+    {
+      "url": "https://sfearnplumbing.co.uk/2020/02",
+      "why": "over the 30-page limit"
+    }
+  ]
+}

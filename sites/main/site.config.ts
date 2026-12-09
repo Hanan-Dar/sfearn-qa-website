@@ -16,6 +16,7 @@ export default defineSite({
     areas: true,
     reviews: true
   },
+  blog: { path: "blog", title: "Blog", description: "News and articles from Sfearn Import QA." },
   forms: {
     inbox: "hanan@pragtex.com",
     turnstileSiteKey: "0x4AAAAAAGniFlEVhLpvD56v"

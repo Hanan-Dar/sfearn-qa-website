@@ -1,13 +1,26 @@
-title: "Contact"
-seo:
-  title: "Contact Sfearn Import QA | Get a quote"
-  description: "Get in touch with Sfearn Import QA in Leeds for a free, written quote. Send us a message, email or call."
-updatedAt: 2026-10-19
-blocks:
-  - blockType: hero
-    title: Get in touch
-    lead: "Tell us about the job and we'll get back to you, usually within one working day."
-
-  - blockType: contact
-    title: Send us a message
-    lead: "A photo or two of the problem helps: reply to our email with them once we're in touch."
+# Imported from https://sfearnplumbing.co.uk/contact (Craeft).
+{
+  "title": "Contact",
+  "seo": {
+    "title": "Contact A Plumber in Leeds | S Fearn Plumbing & Heating",
+    "description": "Looking for a reliable plumbing and heating engineer in Leeds? Contact us today for a free quote on boiler installs, underfloor heating, bathrooms, heat pumps."
+  },
+  "updatedAt": "2026-12-09",
+  "blocks": [
+    {
+      "blockType": "hero",
+      "variant": "page",
+      "title": "Looking for a Reliable Plumber and Heating Engineer in Leeds?",
+      "lead": "Looking for a reliable plumbing and heating engineer in Leeds? Contact us today for a free quote on boiler installs, underfloor heating, bathrooms, heat pumps."
+    },
+    {
+      "blockType": "prose",
+      "body": "You can rely on the team at S Fearn Plumbing and Heating to provide you an unparalleled service. Boiler installations, heat pumps, repairs, underfloor heating and all things plumbing. No job too small. You can always rely on us for:\n\nNo Call Out Charge\n\nQuality Advice\n\nNo Obligation Quotes\n\n6 Months Warranty on All Work\n\n[info@sfearnplumbing.co.uk](mailto:info@sfearnplumbing.co.uk)\n\n[07791 586 147](tel:07791 586 147)\n\n9 Devonshire Crescent, Roundhay, Leeds, LS8 1AX\n\n[Ideas for Your Home](https://ideasforyourhome.org/) - a blog to inspire home improvements"
+    },
+    {
+      "blockType": "contact",
+      "title": "Send us a message",
+      "lead": "A photo or two of the problem helps: reply to our email with them once we're in touch."
+    }
+  ]
+}

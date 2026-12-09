@@ -6,18 +6,6 @@
     "why": "built page"
   },
   {
-    "path": "/about",
-    "expect": 200,
-    "kind": "page",
-    "why": "built page"
-  },
-  {
-    "path": "/areas",
-    "expect": 200,
-    "kind": "page",
-    "why": "built page"
-  },
-  {
     "path": "/contact",
     "expect": 200,
     "kind": "page",
@@ -48,45 +36,260 @@
     "why": "generated file"
   },
   {
-    "path": "/reviews",
-    "expect": 200,
-    "kind": "page",
-    "why": "built page"
-  },
-  {
     "path": "/robots.txt",
     "expect": 200,
     "kind": "file",
     "why": "generated file"
   },
   {
-    "path": "/services",
-    "expect": 200,
-    "kind": "page",
-    "why": "built page"
-  },
-  {
-    "path": "/services/bathroom-installation",
-    "expect": 200,
-    "kind": "page",
-    "why": "built page"
-  },
-  {
-    "path": "/services/boiler-repairs",
-    "expect": 200,
-    "kind": "page",
-    "why": "built page"
-  },
-  {
-    "path": "/services/emergency-plumbing",
-    "expect": 200,
-    "kind": "page",
-    "why": "built page"
-  },
-  {
     "path": "/sitemap.xml",
     "expect": 200,
     "kind": "file",
     "why": "generated file"
+  },
+  {
+    "path": "/blog",
+    "expect": 200,
+    "kind": "page",
+    "why": "the blog"
+  },
+  {
+    "path": "/plumber-in-leeds",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/underfloor-heating",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/bathroom-fitting",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/air-source-heat-pump-installation",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/air-source-heat-pumps-faq",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/boiler-installation-leeds",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/boiler-repair-leeds",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/boiler-service-leeds",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/worcester-bosch-boilers",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/vaillant-boilers",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/worcester-bosch-vs-vaillant-boilers-a-comprehensive-comparison",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/gas-engineer-in-leeds",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/meet-the-team",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/careers",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/ashp-beginners-guide",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/renewable-energy-systems",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/bus-grant",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/underfloor-heating-costs",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/boiler-repair-maintenance",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/boiler-installation",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/how-long-does-a-boiler-service-take",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/radiator-cold-at-top-bottom-or-middle",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/what-gas-engineers-find-when-servicing-a-boiler",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/heating-breakdown-winter-guide",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/are-air-source-heat-pumps-noisy",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/air-conditioning-vs-air-source-heat-pumps-which-is-right-for-your-leeds-home",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/terms-and-conditions",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/worcester-bosch-vs-vaillant-boilers-a-comprehensive-comparison",
+    "expect": 301,
+    "to": "/blog/worcester-bosch-vs-vaillant-boilers-a-comprehensive-comparison",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/ashp-beginners-guide",
+    "expect": 301,
+    "to": "/blog/ashp-beginners-guide",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/renewable-energy-systems",
+    "expect": 301,
+    "to": "/blog/renewable-energy-systems",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/bus-grant",
+    "expect": 301,
+    "to": "/blog/bus-grant",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/underfloor-heating-costs",
+    "expect": 301,
+    "to": "/blog/underfloor-heating-costs",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/how-long-does-a-boiler-service-take",
+    "expect": 301,
+    "to": "/blog/how-long-does-a-boiler-service-take",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/radiator-cold-at-top-bottom-or-middle",
+    "expect": 301,
+    "to": "/blog/radiator-cold-at-top-bottom-or-middle",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/heating-breakdown-winter-guide",
+    "expect": 301,
+    "to": "/blog/heating-breakdown-winter-guide",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/are-air-source-heat-pumps-noisy",
+    "expect": 301,
+    "to": "/blog/are-air-source-heat-pumps-noisy",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/air-conditioning-vs-air-source-heat-pumps-which-is-right-for-your-leeds-home",
+    "expect": 301,
+    "to": "/blog/air-conditioning-vs-air-source-heat-pumps-which-is-right-for-your-leeds-home",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/terms-and-conditions",
+    "expect": 301,
+    "to": "/blog/terms-and-conditions",
+    "kind": "redirect",
+    "why": "the old site's address"
   }
 ]

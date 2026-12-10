@@ -645,5 +645,87 @@
     "to": "/blog/smart-thermostatic-radiator-valves-are-a-great-way-to-easily-zone-central-heating-into-rooms-or-groups-of-rooms",
     "kind": "redirect",
     "why": "the old site's address"
+  },
+  {
+    "path": "/blog/reduce-your-heating-bills-now-with-these-quick-tips",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/air-source-heat-pump-cooling-can-heat-pumps-cool-your-home",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/which-insurance-providers-provide-home-emergency-cover-or-breakdown-cover-for-heat-pumps",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/terms-conditions",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/complaints-procedure",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/gas-engineer-leeds-why-s-fearn-plumbing-and-heating",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/plumber-wetherby",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/cookie-policy-uk",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/privacy-policy",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/ashp-faq",
+    "expect": 301,
+    "to": "/air-source-heat-pumps-faq",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/reduce-your-heating-bills-now-with-these-quick-tips",
+    "expect": 301,
+    "to": "/blog/reduce-your-heating-bills-now-with-these-quick-tips",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/air-source-heat-pump-cooling-can-heat-pumps-cool-your-home",
+    "expect": 301,
+    "to": "/blog/air-source-heat-pump-cooling-can-heat-pumps-cool-your-home",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/which-insurance-providers-provide-home-emergency-cover-or-breakdown-cover-for-heat-pumps",
+    "expect": 301,
+    "to": "/blog/which-insurance-providers-provide-home-emergency-cover-or-breakdown-cover-for-heat-pumps",
+    "kind": "redirect",
+    "why": "the old site's address"
   }
 ]

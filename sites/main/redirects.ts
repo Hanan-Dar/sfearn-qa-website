@@ -50,4 +50,9 @@ export const redirects: RedirectRule[] = [
   { from: "/why-regular-boiler-service-and-a-carbon-monoxide-detector-are-essential-for-home-safety", to: "/blog/why-regular-boiler-service-and-a-carbon-monoxide-detector-are-essential-for-home-safety" },
   { from: "/air-source-heat-pump-benefits", to: "/blog/air-source-heat-pump-benefits" },
   { from: "/smart-thermostatic-radiator-valves-are-a-great-way-to-easily-zone-central-heating-into-rooms-or-groups-of-rooms", to: "/blog/smart-thermostatic-radiator-valves-are-a-great-way-to-easily-zone-central-heating-into-rooms-or-groups-of-rooms" },
+  // The old site's addresses (imported by Craeft).
+  { from: "/ashp-faq", to: "/air-source-heat-pumps-faq" },
+  { from: "/reduce-your-heating-bills-now-with-these-quick-tips", to: "/blog/reduce-your-heating-bills-now-with-these-quick-tips" },
+  { from: "/air-source-heat-pump-cooling-can-heat-pumps-cool-your-home", to: "/blog/air-source-heat-pump-cooling-can-heat-pumps-cool-your-home" },
+  { from: "/which-insurance-providers-provide-home-emergency-cover-or-breakdown-cover-for-heat-pumps", to: "/blog/which-insurance-providers-provide-home-emergency-cover-or-breakdown-cover-for-heat-pumps" },
 ];

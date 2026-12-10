@@ -291,5 +291,359 @@
     "to": "/blog/terms-and-conditions",
     "kind": "redirect",
     "why": "the old site's address"
+  },
+  {
+    "path": "/blog/martin-lewis-on-air-source-heat-pumps-the-energy-suppliers-now-offering-heat-pump-tariffs",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/top-energy-saving-tips-for-christmas-2024-in-leeds",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/boston-spa-beer-festival-s-fearn-plumbing-are-sponsoring-a-beer",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/essential-boiler-questions-answered-for-leeds-residents-your-winter-survival-guide",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/renting-out-a-new-property-do-you-have-a-gas-safe-certificate-in-leeds",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/how-to-save-on-your-gas-and-electric-bills-in-2025",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/top-reasons-why-homeowners-should-consider-an-air-source-heat-pump",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/understanding-boiler-quotes-in-leeds-a-homeowners-checklist",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/up-skilling-our-worcester-bosch-gas-engineers",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/5-features-to-consider-for-your-luxury-bathroom-renovation",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/why-choose-us-for-a-boiler-installation-near-you-in-leeds-in-2026",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/best-boiler-types-for-a-three-bedroom-house-in-leeds",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/smelling-gas-in-your-leeds-home-heres-what-to-do",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/is-an-air-source-heat-pump-suitable-for-your-home",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/can-air-source-heat-pumps-run-radiators",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/using-a-plunger",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/how-to-choose-a-reliable-plumbing-and-heating-expert-for-a-new-boiler",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/the-freezing-start-to-2026-get-a-same-day-boiler-service-in-leeds",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/what-are-the-average-costs-for-installing-a-new-boiler-in-leeds",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/how-do-i-diagnose-common-boiler-faults-at-home",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/connecting-underfloor-heating-with-heat-pumps-pros-and-cons",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/why-regular-boiler-service-and-a-carbon-monoxide-detector-are-essential-for-home-safety",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/air-source-heat-pump-benefits",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/blog/smart-thermostatic-radiator-valves-are-a-great-way-to-easily-zone-central-heating-into-rooms-or-groups-of-rooms",
+    "expect": 200,
+    "kind": "page",
+    "why": "imported from the old site"
+  },
+  {
+    "path": "/hello-world",
+    "expect": 301,
+    "to": "/",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/boiler-service-in-leeds-keeping-your-home-safe-and-warm-with-s-fearn-plumbing-heating",
+    "expect": 301,
+    "to": "/boiler-service-leeds",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/leeds-homeowners-get-your-boiler-service-now-for-a-worry-free-winter",
+    "expect": 301,
+    "to": "/boiler-service-leeds",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/why-upgrading-your-boiler-in-leeds-is-a-smart-investment-for-your-home",
+    "expect": 301,
+    "to": "/boiler-installation-leeds",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/are-there-boiler-installation-services-in-leeds-specialising-in-energy-efficient-models-in-2026-talk-to-us",
+    "expect": 301,
+    "to": "/boiler-installation-leeds",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/essential-guide-to-boiler-service-in-leeds-ensure-your-home-stays-warm-and-efficient",
+    "expect": 301,
+    "to": "/boiler-service-leeds",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/martin-lewis-on-air-source-heat-pumps-the-energy-suppliers-now-offering-heat-pump-tariffs",
+    "expect": 301,
+    "to": "/blog/martin-lewis-on-air-source-heat-pumps-the-energy-suppliers-now-offering-heat-pump-tariffs",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/top-energy-saving-tips-for-christmas-2024-in-leeds",
+    "expect": 301,
+    "to": "/blog/top-energy-saving-tips-for-christmas-2024-in-leeds",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/boston-spa-beer-festival-s-fearn-plumbing-are-sponsoring-a-beer",
+    "expect": 301,
+    "to": "/blog/boston-spa-beer-festival-s-fearn-plumbing-are-sponsoring-a-beer",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/essential-boiler-questions-answered-for-leeds-residents-your-winter-survival-guide",
+    "expect": 301,
+    "to": "/blog/essential-boiler-questions-answered-for-leeds-residents-your-winter-survival-guide",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/renting-out-a-new-property-do-you-have-a-gas-safe-certificate-in-leeds",
+    "expect": 301,
+    "to": "/blog/renting-out-a-new-property-do-you-have-a-gas-safe-certificate-in-leeds",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/how-to-save-on-your-gas-and-electric-bills-in-2025",
+    "expect": 301,
+    "to": "/blog/how-to-save-on-your-gas-and-electric-bills-in-2025",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/top-reasons-why-homeowners-should-consider-an-air-source-heat-pump",
+    "expect": 301,
+    "to": "/blog/top-reasons-why-homeowners-should-consider-an-air-source-heat-pump",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/understanding-boiler-quotes-in-leeds-a-homeowners-checklist",
+    "expect": 301,
+    "to": "/blog/understanding-boiler-quotes-in-leeds-a-homeowners-checklist",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/up-skilling-our-worcester-bosch-gas-engineers",
+    "expect": 301,
+    "to": "/blog/up-skilling-our-worcester-bosch-gas-engineers",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/5-features-to-consider-for-your-luxury-bathroom-renovation",
+    "expect": 301,
+    "to": "/blog/5-features-to-consider-for-your-luxury-bathroom-renovation",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/why-choose-us-for-a-boiler-installation-near-you-in-leeds-in-2026",
+    "expect": 301,
+    "to": "/blog/why-choose-us-for-a-boiler-installation-near-you-in-leeds-in-2026",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/best-boiler-types-for-a-three-bedroom-house-in-leeds",
+    "expect": 301,
+    "to": "/blog/best-boiler-types-for-a-three-bedroom-house-in-leeds",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/smelling-gas-in-your-leeds-home-heres-what-to-do",
+    "expect": 301,
+    "to": "/blog/smelling-gas-in-your-leeds-home-heres-what-to-do",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/is-an-air-source-heat-pump-suitable-for-your-home",
+    "expect": 301,
+    "to": "/blog/is-an-air-source-heat-pump-suitable-for-your-home",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/can-air-source-heat-pumps-run-radiators",
+    "expect": 301,
+    "to": "/blog/can-air-source-heat-pumps-run-radiators",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/using-a-plunger",
+    "expect": 301,
+    "to": "/blog/using-a-plunger",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/how-to-choose-a-reliable-plumbing-and-heating-expert-for-a-new-boiler",
+    "expect": 301,
+    "to": "/blog/how-to-choose-a-reliable-plumbing-and-heating-expert-for-a-new-boiler",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/the-freezing-start-to-2026-get-a-same-day-boiler-service-in-leeds",
+    "expect": 301,
+    "to": "/blog/the-freezing-start-to-2026-get-a-same-day-boiler-service-in-leeds",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/what-are-the-average-costs-for-installing-a-new-boiler-in-leeds",
+    "expect": 301,
+    "to": "/blog/what-are-the-average-costs-for-installing-a-new-boiler-in-leeds",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/how-do-i-diagnose-common-boiler-faults-at-home",
+    "expect": 301,
+    "to": "/blog/how-do-i-diagnose-common-boiler-faults-at-home",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/connecting-underfloor-heating-with-heat-pumps-pros-and-cons",
+    "expect": 301,
+    "to": "/blog/connecting-underfloor-heating-with-heat-pumps-pros-and-cons",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/why-regular-boiler-service-and-a-carbon-monoxide-detector-are-essential-for-home-safety",
+    "expect": 301,
+    "to": "/blog/why-regular-boiler-service-and-a-carbon-monoxide-detector-are-essential-for-home-safety",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/air-source-heat-pump-benefits",
+    "expect": 301,
+    "to": "/blog/air-source-heat-pump-benefits",
+    "kind": "redirect",
+    "why": "the old site's address"
+  },
+  {
+    "path": "/smart-thermostatic-radiator-valves-are-a-great-way-to-easily-zone-central-heating-into-rooms-or-groups-of-rooms",
+    "expect": 301,
+    "to": "/blog/smart-thermostatic-radiator-valves-are-a-great-way-to-easily-zone-central-heating-into-rooms-or-groups-of-rooms",
+    "kind": "redirect",
+    "why": "the old site's address"
   }
 ]
